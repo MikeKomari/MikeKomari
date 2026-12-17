@@ -2,7 +2,7 @@
 
 **Software engineer** · Computer Science @ BINUS University · Jakarta, Indonesia
 
-- 🧱 **Full-stack, front end to back end.** I build complete products, from database and APIs to the interface people use.
+- 🧱 **Full-Stack, Frontend to Backend.** I build complete products, from database and APIs to the interface people use.
 - 🚀 **Now heading into AI and DevOps.** LLM agents that do real work, plus the platform side: containers, Kubernetes, CI/CD and observability.
 
 🏆 **1st place, AI Agents — Garda Tech National Innovation Competition 2026** ([SALURA](https://github.com/MikeKomari/SALURA))
